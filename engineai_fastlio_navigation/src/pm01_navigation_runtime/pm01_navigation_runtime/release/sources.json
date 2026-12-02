@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "project": "fastlio_navigation",
+  "version": "v1.0.0",
+  "github_manifest": "https://github.com/engineai-robotics/engineai_tutorials/releases/download/pm01-navigation-v1.0.0/release.json?image=fe027e76c106",
+  "aliyun": {
+    "image": "acr-engineai-robotics-open-registry.cn-wulanchabu.cr.aliyuncs.com/engineai-robotics-open/pm01-fastlio-navigation:v1.0.0",
+    "manifest_digest": "sha256:056033e2a8c29135ce3ca359aad91b58e2491fee798a1e596e34972d416407ca",
+    "config_digest": "sha256:642e9e22daa354105256a63af4db36c20d9ee081d43240047ead63c1b1838400",
+    "architecture": "arm64",
+    "image_fingerprint": "4cfc2b87b7e2acf37cf12e7aaeeaca896298dc4984ad61b868dc0c9f36b0ee6f",
+    "source_revision": "fe027e76c10643afbdb1139e642fb957e54c8cc4",
+    "source_sha256": "2bfc599af15ccd4c317df5292f07cc708d39fddadcaac28188fa003ce5db96f1",
+    "local_image": "pm01-navigation:v1.0.0-arm64",
+    "available": true
+  },
+  "github": {
+    "architecture": "arm64",
+    "source_revision": "fe027e76c10643afbdb1139e642fb957e54c8cc4",
+    "image_fingerprint": "4cfc2b87b7e2acf37cf12e7aaeeaca896298dc4984ad61b868dc0c9f36b0ee6f",
+    "source_sha256": "2bfc599af15ccd4c317df5292f07cc708d39fddadcaac28188fa003ce5db96f1"
+  }
+}
