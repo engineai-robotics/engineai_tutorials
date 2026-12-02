@@ -1,0 +1,6 @@
+<library path="pm01_nav_planners">
+  <class type="pm01_fastlio_nav::RevisionStaticLayer" base_class_type="nav2_costmap_2d::Layer">
+    <description>Static navigation map with acknowledgement after the master grid is updated.</description>
+  </class>
+  <class type="pm01_fastlio_nav::ObservedObstacleLayer" base_class_type="nav2_costmap_2d::Layer"/>
+</library>
